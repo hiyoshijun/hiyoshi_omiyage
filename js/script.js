@@ -4,3 +4,6 @@ console.log("JavaScriptが正常に読み込まれました");
 
 // GitHubとの連携練習
 console.log("GitHubとの連携を練習しています");
+
+// GitHub連携の第2回練習
+console.log("ブランチの操作を復習しています");
